@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-module-runtime:perl-module-runtime:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ],
+    "Requires": [
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Module-Runtime@0.016-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fbe87e07b5ec451c45f7d0494c1660cac862599fa7c48220548047fba056f9d6",
+  "metadata_format": 2,
+  "package_dir": "perl-Module-Runtime",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Module-Runtime.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Module-Runtime-0.016.tar.gz",
+        "gost12": "a4980562f32c7a6b8a07b1ffd470e1e41a01a83ca1f18068475f24205bc3fdbd",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Module-Runtime-0.016.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/Module-Runtime-0.016.tar.gz",
+        "sha256": "68302ec646833547d410be28e09676db75006f4aa58a11f3bdb44ffe99f0f024",
+        "size": 18275,
+        "token": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/Module-Runtime-0.016.tar.gz",
+        "wanted": "Module-Runtime-0.016.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.016-1",
+    "gost12": "1304c1d8da1c7e8b890aa69aefa7900a98ee2be2c38b0db80eb5d1cb935f28d1",
+    "license": "Artistic-1.0-Perl",
+    "name_tag": "perl-Module-Runtime",
+    "preprocessed_sha256": "3b98671833b7420c75fcdb938047cbbaf929da2fef1a9f4986ec1aeb98b528a9",
+    "release": "1",
+    "sha256": "c1c049fafd36091018c5c11e35414c36741f7992b8b9a52388515787f35d84ad",
+    "summary": "Utilities for runtime module loading",
+    "url": "https://metacpan.org/pod/Module::Runtime",
+    "version": "0.016"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

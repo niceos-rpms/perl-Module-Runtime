@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Module-Runtime-0.016.tar.gz",
+      "gost12": "a4980562f32c7a6b8a07b1ffd470e1e41a01a83ca1f18068475f24205bc3fdbd",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Module-Runtime-0.016.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/Module-Runtime-0.016.tar.gz",
+      "sha256": "68302ec646833547d410be28e09676db75006f4aa58a11f3bdb44ffe99f0f024",
+      "size": 18275,
+      "token": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/Module-Runtime-0.016.tar.gz",
+      "wanted": "Module-Runtime-0.016.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Module-Runtime",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.016-1",
+    "name": "perl-Module-Runtime",
+    "release": "1",
+    "version": "0.016"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Module-Runtime.spec",
+    "gost12": "1304c1d8da1c7e8b890aa69aefa7900a98ee2be2c38b0db80eb5d1cb935f28d1",
+    "preprocessed_sha256": "3b98671833b7420c75fcdb938047cbbaf929da2fef1a9f4986ec1aeb98b528a9",
+    "sha256": "c1c049fafd36091018c5c11e35414c36741f7992b8b9a52388515787f35d84ad"
+  }
+}

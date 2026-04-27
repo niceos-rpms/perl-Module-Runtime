@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Module::Runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Module-Runtime",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Module-Runtime"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.016-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c1c049fafd36091018c5c11e35414c36741f7992b8b9a52388515787f35d84ad"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fbe87e07b5ec451c45f7d0494c1660cac862599fa7c48220548047fba056f9d6"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Module-Runtime@0.016-1",
+      "type": "library",
+      "version": "0.016-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "68302ec646833547d410be28e09676db75006f4aa58a11f3bdb44ffe99f0f024"
+        }
+      ],
+      "name": "Module-Runtime-0.016.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/Module-Runtime-0.016.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Module-Runtime-0.016.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Module::Runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Module-Runtime",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Module-Runtime"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.016-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c1c049fafd36091018c5c11e35414c36741f7992b8b9a52388515787f35d84ad"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fbe87e07b5ec451c45f7d0494c1660cac862599fa7c48220548047fba056f9d6"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Module-Runtime@0.016-1",
+      "type": "library",
+      "version": "0.016-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
